@@ -8,4 +8,4 @@ This is a collection of interesting resources related to tracking the progress o
    * [GovLab](http://thegovlab.org/blog/)
    * [Sunlight foundation](http://sunlightfoundation.com/)
    * [Open Data -- Deloitte](http://www2.deloitte.com/content/dam/Deloitte/uk/Documents/deloitte-analytics/open-data-driving-growth-ingenuity-and-innovation.pdf)
-   * [Smart Cities and Resiliency](http://insights.wired.com/profiles/blogs/smart-cities-big-data-and-resiliency#axzz3TDx0TNan)
+   * [Smart Cities and Resiliency](http://insights.wired.com/profiles/blogs/smart-cities-big-data-and-resiliency#axzz3TDx0TNan) / [Source - UN](http://www.unglobalpulse.org/big-data-resilient-cities)
